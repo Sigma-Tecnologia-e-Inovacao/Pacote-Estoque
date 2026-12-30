@@ -1,0 +1,3 @@
+-- Estoque: slug unico, sem diferenciar maiusculas
+CREATE UNIQUE INDEX INOVA.UK_ITM_SLUG_LOWER ON INOVA.LAB_EST_ITEM (LOWER(SLUG))
+  TABLESPACE BRCAD_DATA;

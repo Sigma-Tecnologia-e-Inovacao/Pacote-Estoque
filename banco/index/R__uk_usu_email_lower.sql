@@ -1,0 +1,3 @@
+-- Estoque: e-mail unico, sem diferenciar maiusculas
+CREATE UNIQUE INDEX INOVA.UK_USU_EMAIL_LOWER ON INOVA.LAB_EST_USUARIO (LOWER(EMAIL))
+  TABLESPACE BRCAD_DATA;

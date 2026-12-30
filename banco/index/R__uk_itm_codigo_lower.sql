@@ -1,0 +1,3 @@
+-- Estoque: codigo unico, sem diferenciar maiusculas
+CREATE UNIQUE INDEX INOVA.UK_ITM_CODIGO_LOWER ON INOVA.LAB_EST_ITEM (LOWER(CODIGO))
+  TABLESPACE BRCAD_DATA;

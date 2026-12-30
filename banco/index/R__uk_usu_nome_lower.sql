@@ -1,0 +1,3 @@
+-- Estoque: nome unico, sem diferenciar maiusculas
+CREATE UNIQUE INDEX INOVA.UK_USU_NOME_LOWER ON INOVA.LAB_EST_USUARIO (LOWER(NOME))
+  TABLESPACE BRCAD_DATA;

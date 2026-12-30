@@ -5,8 +5,8 @@ O guia completo está em `Pacote-Estoque.pdf`.
 
 ## Antes de começar
 
-O pacote **não traz os scripts de criação do banco (DDL)**. Sem as tabelas, o app abre, mas o login não funciona.
-O banco deve ser **novo**, separado do laboratório.
+Crie o banco com os scripts da pasta `banco/` (ver `banco/README.md`). Sem as tabelas, o app abre, mas o login não funciona.
+O banco deve ser **novo**, separado do laboratório. Peça a revisão do DBA antes de usar em produção.
 
 ## Rodar o pacote sozinho
 
