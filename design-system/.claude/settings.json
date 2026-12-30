@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-platform": {
+      "source": {
+        "source": "url",
+        "url": "git@gitlab.calcadosbeirario.app.br:beirario/projetos/automacao-inovacao/start-kit/claude-platform.git"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "core-agents@claude-platform": true
+  }
+}

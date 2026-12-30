@@ -1,0 +1,9 @@
+/* Inter — a fonte do BR Inova.
+   Carregada do mesmo jeito que o app de referência (br-inova,
+   frontend/index.html): CSS do Google Fonts, pesos 400/500/700. O Google mantém
+   essa folha sempre apontando para os arquivos vigentes. (Versões anteriores
+   deste pacote fixavam URLs "v18" do gstatic, que passaram a responder 404 e
+   faziam o texto cair para a fonte do sistema.)
+   Este @import precisa ser a primeira regra do CSS final: mantenha
+   "tokens/fonts.css" como o primeiro @import de styles.css. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");

@@ -1,0 +1,28 @@
+{
+  "name": "br-inova-design-system",
+  "version": "0.3.0",
+  "description": "BR Inova Design System — tokens e componentes React padrão da equipe de Automação e Inovação (Beira Rio).",
+  "author": "Automação e Inovação",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "style": "./styles.css",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./styles.css": "./styles.css",
+    "./tokens/*.css": "./tokens/*.css",
+    "./components/components.css": "./components/components.css",
+    "./assets/*": "./assets/*"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "scripts": {
+    "parity": "node parity/run.mjs"
+  }
+}

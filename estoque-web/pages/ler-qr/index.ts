@@ -1,0 +1,1 @@
+export { LerQr } from './LerQr';

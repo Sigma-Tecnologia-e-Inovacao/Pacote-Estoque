@@ -1,0 +1,1 @@
+export { Administrativo } from './Administrativo';

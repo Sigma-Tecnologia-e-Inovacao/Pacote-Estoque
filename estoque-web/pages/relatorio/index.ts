@@ -1,0 +1,1 @@
+export { Relatorio } from './Relatorio';

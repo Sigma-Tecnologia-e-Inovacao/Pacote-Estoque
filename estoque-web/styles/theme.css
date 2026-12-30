@@ -1,0 +1,55 @@
+/*
+ * App-level variables. Colors, typography, radii, borders, shadows and the
+ * spacing scale come straight from the design system tokens
+ * (`br-inova-design-system/tokens/*`), which are the values of the reference
+ * app (br-inova). Nothing from them is redefined here.
+ *
+ * What the tokens do not cover (layout measures and the semantic aliases the
+ * app needs) lives below, once. The measures are the ones of the reference
+ * AppShell (br-inova, frontend/src/app/layout/AppShell.tsx). Remember that
+ * the reference Tailwind uses the design system scale for sizes too:
+ * `h-8`/`w-8` = var(--space-8) = 48px, `w-5` = var(--space-5) = 24px.
+ */
+:root {
+  /* App frame (AppShell of the reference app). */
+  --header-height: 4rem; /* h-16 */
+  --sidebar-width: 15rem; /* w-60 */
+  --content-max: 80rem; /* max-w-7xl */
+  --breakpoint-drawer: 1024px; /* `lg`: from here the sidebar is fixed; below it is a drawer (also hard-coded in the @media below: CSS cannot read variables there) */
+  --overlay: rgba(0, 0, 0, 0.3);
+
+  /* Header details. */
+  --logo-height: var(--space-8); /* h-8 */
+  --header-rule: 2px;
+  --header-rule-opacity: 0.2;
+  --avatar-size: var(--space-8); /* w-8 h-8 */
+  --burger-size: 40px; /* p-2 around a w-5 icon */
+
+  /* Sidebar items. */
+  --nav-item-gap: var(--space-3);
+  --nav-icon-size: var(--space-5); /* w-5 h-5 */
+
+  /* Notifications popover: w-96 in the reference. */
+  --notifications-width: 24rem;
+
+  /* Chart series: the stage colors of the design system (indigo = "A fazer",
+     amber-brown = "Em andamento"), the same pair the reference uses for its
+     distribution bar. Distinct in hue under every color-vision type. */
+  --chart-entrada: var(--stage-todo-text);
+  --chart-saida: var(--stage-wip-text);
+  /* Stock charts of the report. Entradas/saídas keep their own pair above. */
+  --chart-estoque: var(--color-info-subtle-text);
+  --chart-saldo: var(--color-warning);
+  --chart-critico: var(--color-danger);
+  --chart-minimo: var(--color-muted);
+
+  /* Small uppercase section labels ("GRUPO", "CÓDIGO"...). */
+  --label-size: var(--font-size-xs);
+  --label-weight: var(--font-weight-medium);
+  --label-tracking: var(--tracking-wide);
+}
+
+html,
+body {
+  background: var(--surface-page);
+}

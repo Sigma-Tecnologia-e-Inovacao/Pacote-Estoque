@@ -1,0 +1,9 @@
+/* Paleta deterministica de avatar - 6 slots, selecionados por (person.id % 6). */
+:root{
+  --avatar-0-bg:#EEF2FF;--avatar-0-text:#3730A3;
+  --avatar-1-bg:#ECFDF5;--avatar-1-text:#065F46;
+  --avatar-2-bg:#FFFBEB;--avatar-2-text:#92400E;
+  --avatar-3-bg:#FEF2F2;--avatar-3-text:#991B1B;
+  --avatar-4-bg:#EFF6FF;--avatar-4-text:#1E40AF;
+  --avatar-5-bg:#FAF5FF;--avatar-5-text:#6B21A8;
+}

@@ -1,0 +1,18 @@
+/* Escala base 4px.
+   ATENÇÃO: é a escala do tailwind.config.ts do br-inova, que SUBSTITUI a do
+   Tailwind para as chaves 1-6 e 8. Lá, a chave N de qualquer utilitário
+   (p-N, mb-N, gap-N, w-N, h-N...) vale var(--space-N): p-6 = 32px, h-8 = 48px,
+   w-5 = 24px. Ao espelhar uma classe do br-inova, leia o número como chave
+   desta escala, não como o Tailwind padrão (6 = 24px). Chaves fora dessa lista
+   (7, 10, 11, 12, 16...) mantêm o valor padrão do Tailwind. */
+:root{
+  --space-1:0.25rem;  /* 4  */
+  --space-2:0.5rem;   /* 8  */
+  --space-3:0.75rem;  /* 12 */
+  --space-4:1rem;     /* 16 */
+  --space-5:1.5rem;   /* 24 */
+  --space-6:2rem;     /* 32 */
+  --space-8:3rem;     /* 48 */
+  --space-16:4rem;    /* 64 - py-16 do Tailwind (chave 16 não é redefinida no br-inova) */
+  --tap-target-min:44px;
+}

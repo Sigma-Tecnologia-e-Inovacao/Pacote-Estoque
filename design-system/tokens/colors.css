@@ -1,0 +1,53 @@
+/* Beira Rio - cores. Valores identicos a
+   frontend/src/design-system/tokens.css do repositorio br-inova. */
+:root{
+  /* Marca / primarias */
+  --color-primary:#D71920;      /* vermelho Beira Rio (marca/realce) */
+  --color-primary-600:#B5141B;  /* fundo de botao com texto (AA >= 4.5:1) */
+  --color-primary-700:#8E0F15;  /* pressionado / enfase */
+  --color-primary-800:#5C0A0D;  /* bordo da esfera do logo (gradientes) */
+  --color-on-primary:#FFFFFF;
+  --color-primary-subtle:#FEF2F2;
+
+  /* Neutros / superficies */
+  --color-ink:#161616;
+  --color-surface:#FFFFFF;
+  --color-surface-2:#F6F6F7;
+  --color-border:#E4E4E7;
+  --color-muted:#6B7280;
+
+  /* Semanticos */
+  --color-success:#1E9E5A;
+  --color-warning:#E0A100;
+  --color-on-warning:#161616;
+  --color-danger:#D71920;
+  --color-on-danger:#FFFFFF;
+
+  /* Semanticos sutis (fundo + texto + borda) */
+  --color-success-subtle:#ECFDF5;
+  --color-success-subtle-text:#065F46;
+  --color-success-subtle-border:#A7F3D0;
+  --color-warning-subtle:#FFFBEB;
+  --color-warning-subtle-text:#92400E;
+  --color-warning-subtle-border:#FDE68A;
+  --color-danger-subtle:#FEF2F2;
+  --color-danger-subtle-text:#991B1B;
+  --color-danger-subtle-border:#FECACA;
+  --color-info-subtle:#EFF6FF;
+  --color-info-subtle-text:#1E40AF;
+  --color-info-subtle-border:#BFDBFE;
+
+  /* Botao primario - alias semantico que garante AA */
+  --btn-primary-bg:var(--color-primary-600);
+  --btn-primary-bg-hover:var(--color-primary-700);
+  --btn-primary-fg:var(--color-on-primary);
+
+  /* Aliases semanticos de texto e superficie */
+  --text-body:var(--color-ink);
+  --text-muted:var(--color-muted);
+  --text-on-brand:var(--color-on-primary);
+  --surface-page:var(--color-surface-2);
+  --surface-card:var(--color-surface);
+  --border-default:var(--color-border);
+  --focus-ring:var(--color-primary-600);
+}

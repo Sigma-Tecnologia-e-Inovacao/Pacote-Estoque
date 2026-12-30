@@ -1,0 +1,1 @@
+export { Gerenciamento } from './Gerenciamento';
